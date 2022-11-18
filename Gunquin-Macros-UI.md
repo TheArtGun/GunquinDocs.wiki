@@ -36,9 +36,12 @@ The distance can also be visually adjusted with the Cross visual coming from the
 ### F-Stop
 Blur amount - the lower the number the more blur is applied
 
+![402140f063a38aeaa6e6b300305764f8](https://user-images.githubusercontent.com/46326918/202792816-350d75af-2d94-49f5-8de4-ee95666646ab.gif)
 
 ## Camera Follows View
 When the camera is selected, it will follow the viewport navigation. Normally, using any viewport navigation will exit from the camera. With this option checked, the camera will stay with navigation.
+
+![Cmera](https://user-images.githubusercontent.com/46326918/202793238-9af0326f-97bf-45a6-890e-5881729bace5.gif)
 
 # Render Settings
 
