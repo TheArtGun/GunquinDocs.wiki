@@ -44,6 +44,11 @@ When the camera is selected, it will follow the viewport navigation. Normally, u
 ![Cmera](https://user-images.githubusercontent.com/46326918/202793238-9af0326f-97bf-45a6-890e-5881729bace5.gif)
 
 # Render Settings
+## Engine 
+Switches between Cycles and Eevee
+
+![image](https://user-images.githubusercontent.com/46326918/202813638-b566a10b-b4a9-445a-8f82-aede40794f7d.png)
+
 ## Resolution X/Y
 Changes the Pixel size of the rendered image and aspect ratio of the camera
 
