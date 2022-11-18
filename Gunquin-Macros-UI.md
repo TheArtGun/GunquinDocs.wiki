@@ -16,6 +16,12 @@ These essentially do the same thing and effect the Field of View (How large the 
 
 ![c2f7fad98b33ded348b8d7b37155ccba](https://user-images.githubusercontent.com/46326918/202790106-70b8a5f9-94d0-433b-9966-60931a0bdbda.gif)
 
+## Shift XY
+Shift X/Y allows you to pan the camera without changing perspective. Another way to think about it would be changing the location of a 1 point perspective ruler. It allows you to move the camera without changing the perspective of the character.
+
+![4dfac9ab959cdfa347d0a878e1c975a8](https://user-images.githubusercontent.com/46326918/202816890-9c503b0c-29e3-4418-a05a-82ca63ea2c5e.gif)
+
+
 ## Show Thirds, Darken Outside View
 Shows the thirds composition guide, and the slider darkens the view outside of the camera so you can isolate what will be in the final render.
 
