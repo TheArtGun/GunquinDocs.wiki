@@ -106,3 +106,8 @@ There are 4 heads available, the Skeleton, a couple faces, and a Reference Head 
 
 There are a number of sliders, which change the proportions and features of the Gunquin.
 Some of the sliders don't affect the Muscular version of the character, but effect the Soft version. The Muscular version doesn't feature any fat deposits (aside from the Breasts) and as such, features that rely on fat such as stomach size are not affected. 
+
+![c2f7fad98b33ded348b8d7b37155ccba](https://user-images.githubusercontent.com/46326918/202810469-f6d575a8-c820-48d4-b043-429b11ca2bac.gif)
+
+The Arm Length, Leg Length, Hand Size, and Foot Size sliders can cause issues with IK/FK snapping. It should mostly work but things might be offset slightly due to the large number of transformations that are happening on abnormal scales. This was the closest I could get it!
+
