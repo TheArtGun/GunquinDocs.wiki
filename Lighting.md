@@ -1,9 +1,9 @@
 # Default Lighting
 By default, the Gunquin file includes a basic front and back light.
 
-![image](https://user-images.githubusercontent.com/46326918/202819074-7cade703-6ddb-402e-a266-3532017d3ffd.png)
+![image](https://user-images.githubusercontent.com/46326918/202820471-aa38d1a0-b044-4c4c-a018-43471f5ece79.png)
 
-(Image take from the Rendering Workspace Tab)
+(Image taken from the Rendering Workspace Tab)
 
 ![c43d270397dc57c36573c29d660e23dc](https://user-images.githubusercontent.com/46326918/202819196-d515ae93-e782-454a-8788-fc0696462b4b.gif)
 
