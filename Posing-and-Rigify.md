@@ -117,6 +117,23 @@ Rotating these arrows to the side will rock/tilt the foot.
 
 ![627366f51e891969f8d45114f5afe0c2](https://user-images.githubusercontent.com/46326918/202818833-25d27017-1a22-46c7-a616-299ae7cf3ec6.gif)
 
+# Pose Library
 
+Make sure you set up the pose library correctly, you can find it on it's own page in this wiki via the index on the top right or by [clicking here](https://github.com/TheArtGun/GunquinDocs/wiki/Pose-Library-Set-Up-(IMPORTANT)) 
 
+## Applying poses
+Select a pose from the library, click "select" to select the related bones, and either "Apply" Or "Interactive Blend"
+Blend will blend between the current pose and the pose library pose, you can control how much by sliding your mouse left or right and clicking to confirm.
+Apply will just swap instantly to the pose. 
+If the pose looks odd, make sure you have all the Rig Layers enabled so no bones are being left behind. Pose Library poses will only affect selected and visible bones. 
 
+![Hand Posing](https://user-images.githubusercontent.com/46326918/202824299-6f096d7a-c6f0-491c-8b24-0816eca7c517.gif)
+
+## Mirroring the Pose
+Just click the little "Flip" checkbox in the Pose Library panel. This will select and apply poses to the opposite side, or for full-bodied poses it'll mirror everything.
+
+![c43d270397dc57c36573c29d660e23dc](https://user-images.githubusercontent.com/46326918/202824481-cda01951-b391-4c6b-b2e8-b153bbaa4aa5.gif)
+
+## Reset Pose
+To reset the pose, use the "RESET_ALL" Pose. This will return the Gunquin to it's default pose. This won't affect the body sliders, only the pose bones.
+**It will however reset the poses that change the character's proportions so keep that in mind** 
