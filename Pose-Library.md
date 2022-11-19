@@ -6,12 +6,17 @@ By default, you will only have the RESET pose.
 In order to add more poses, find somewhere safe on your PC to put the Library. It doesn't have to be in your project files, you won't really be touching it unless there is a new pose library release or an update to this first Library for the Gunquins.
 
 The Gunquin download should include two folders
+
 ![image](https://user-images.githubusercontent.com/46326918/202822628-0b9ba8fd-df72-4d67-918e-3759f36216e5.png)
 
 The file you'll be playing with is in the Gunquin folder.
 The Gunquin_Library Folder is where the poses are saved. If you want you can keep them together, but it's up to you. Just remember where you put the Library and for the love of god don't leave it in your downloads :'D
 
-Once you've put your Gunquin Library somewhere safe copy the file path. Then, we need to add it to Blender so the program knows where it is. To do this, go to Edit>Preferences>File Paths
+Once you've put your Gunquin Library somewhere safe, **copy the file path**. 
+
+![image](https://user-images.githubusercontent.com/46326918/202823961-b6dc63ed-79da-4510-871a-939ec97da928.png)
+
+Then, we need to add it to Blender so the program knows where it is. To do this, go to Edit>Preferences>File Paths
 Then click the little plus in the bottom right corner.
 
 ![image](https://user-images.githubusercontent.com/46326918/202822258-5a460f55-2383-41ce-9def-de53b313dc56.png)
