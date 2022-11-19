@@ -19,7 +19,7 @@ Once you've put your Gunquin Library somewhere safe, **copy the file path**.
 Then, we need to add it to Blender so the program knows where it is. To do this, go to Edit>Preferences>File Paths
 Then click the little plus in the bottom right corner.
 
-![image](https://user-images.githubusercontent.com/46326918/202822258-5a460f55-2383-41ce-9def-de53b313dc56.png)
+![image](https://user-images.githubusercontent.com/46326918/202824144-a96784ab-da93-40af-ad09-0398eaec92d3.png)
 
 This'll pop up a File viewer window, paste your file path in the top bar and double click the Gunquin_Library folder
 
@@ -32,7 +32,8 @@ Then select the library folder you'd like to add. If we upload future pose packs
 
 Then save your preferences (MAKE SURE YOU DO THIS or blender will forget what you did here the next time you open it)
 
-![image](https://user-images.githubusercontent.com/46326918/202823037-c129e24a-5865-4765-945f-25fee8fa6d0f.png)
+![image](https://user-images.githubusercontent.com/46326918/202824092-0d838494-c2ce-4eda-bff7-0a78a812de07.png)
+
 
 Now, in the Asset Library we can select our Gunquin Library file and it'll load all of those poses.
 
