@@ -67,7 +67,8 @@ Changes the Render quality- More samples means longer but more accurate renders.
 Denoising in the viewport rendering can cause it to be slow, if you have a worse GPU, consider turning this off to help performance. Even if it looks noisy, the render will still use denoising and look okay.
 
 ## Simplify Viewport
-The meshes have very high polycounts with all the sculpting/subdivision visible, it's recommended to keep this off for better performance.
+The meshes have very high polycounts with all the sculpting/subdivision visible, it's recommended to keep this off for better performance while posing.
+Once you've completed posing, or would like to see how the muscle look in high definition, turning this off will produce a nice result for study.
 
 ## View Type
 Changes between the standard non-shaded viewport and other view modes, including material and rendered.
